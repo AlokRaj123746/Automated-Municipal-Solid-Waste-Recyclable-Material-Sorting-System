@@ -1,0 +1,110 @@
+{
+    "total_images": 15515,
+    "exact_duplicates_count": 37,
+    "duplicate_groups_count": 108,
+    "images_in_duplicate_groups": 227,
+    "phash_distance_threshold": 2,
+    "sample_duplicate_groups": [
+        {
+            "group_id": 14418,
+            "class": "trash",
+            "count": 7,
+            "files": [
+                "trash370.jpg",
+                "trash409.jpg",
+                "trash413.jpg",
+                "trash437.jpg",
+                "trash463.jpg",
+                "trash631.jpg",
+                "trash652.jpg"
+            ]
+        },
+        {
+            "group_id": 9227,
+            "class": "green-glass",
+            "count": 3,
+            "files": [
+                "green-glass277.jpg",
+                "green-glass410.jpg",
+                "green-glass526.jpg"
+            ]
+        },
+        {
+            "group_id": 9121,
+            "class": "green-glass",
+            "count": 3,
+            "files": [
+                "green-glass115.jpg",
+                "green-glass210.jpg",
+                "green-glass430.jpg"
+            ]
+        },
+        {
+            "group_id": 9135,
+            "class": "green-glass",
+            "count": 3,
+            "files": [
+                "green-glass2.jpg",
+                "green-glass292.jpg",
+                "green-glass443.jpg"
+            ]
+        },
+        {
+            "group_id": 9268,
+            "class": "green-glass",
+            "count": 3,
+            "files": [
+                "green-glass413.jpg",
+                "green-glass517.jpg",
+                "green-glass563.jpg"
+            ]
+        },
+        {
+            "group_id": 12501,
+            "class": "shoes",
+            "count": 3,
+            "files": [
+                "shoes1049.jpg",
+                "shoes1319.jpg",
+                "shoes1390.jpg"
+            ]
+        },
+        {
+            "group_id": 13657,
+            "class": "shoes",
+            "count": 3,
+            "files": [
+                "shoes1065.jpg",
+                "shoes1482.jpg",
+                "shoes651.jpg"
+            ]
+        },
+        {
+            "group_id": 2029,
+            "class": "brown-glass",
+            "count": 2,
+            "files": [
+                "brown-glass103.jpg",
+                "brown-glass189.jpg"
+            ]
+        },
+        {
+            "group_id": 3116,
+            "class": "cardboard",
+            "count": 2,
+            "files": [
+                "cardboard532.jpg",
+                "cardboard620.jpg"
+            ]
+        },
+        {
+            "group_id": 2767,
+            "class": "cardboard",
+            "count": 2,
+            "files": [
+                "cardboard245.jpg",
+                "cardboard306.jpg"
+            ]
+        }
+    ]
+}

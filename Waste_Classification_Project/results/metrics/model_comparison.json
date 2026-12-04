@@ -1,0 +1,48 @@
+{
+    "models_evaluated": [
+        {
+            "Model": "CUSTOM CNN",
+            "model_key": "custom_cnn",
+            "Accuracy (%)": 29.74,
+            "Macro F1": 0.2767,
+            "Weighted F1": 0.2708,
+            "Macro Precision": 0.3167,
+            "Macro Recall": 0.3747,
+            "Inference Latency (ms)": 20.59,
+            "Training Time (s)": 184.54
+        },
+        {
+            "Model": "MOBILENET V2",
+            "model_key": "mobilenet_v2",
+            "Accuracy (%)": 89.32,
+            "Macro F1": 0.8549,
+            "Weighted F1": 0.8914,
+            "Macro Precision": 0.8534,
+            "Macro Recall": 0.8656,
+            "Inference Latency (ms)": 22.06,
+            "Training Time (s)": 252.5
+        },
+        {
+            "Model": "EFFICIENTNET B0",
+            "model_key": "efficientnet_b0",
+            "Accuracy (%)": 88.16,
+            "Macro F1": 0.8361,
+            "Weighted F1": 0.8813,
+            "Macro Precision": 0.83,
+            "Macro Recall": 0.8463,
+            "Inference Latency (ms)": 25.13,
+            "Training Time (s)": 305.42
+        }
+    ],
+    "champion_model": {
+        "Model": "MOBILENET V2",
+        "model_key": "mobilenet_v2",
+        "Accuracy (%)": 89.32,
+        "Macro F1": 0.8549,
+        "Weighted F1": 0.8914,
+        "Macro Precision": 0.8534,
+        "Macro Recall": 0.8656,
+        "Inference Latency (ms)": 22.06,
+        "Training Time (s)": 252.5
+    }
+}

@@ -1,0 +1,4 @@
+Model,model_key,Accuracy (%),Macro F1,Weighted F1,Macro Precision,Macro Recall,Inference Latency (ms),Training Time (s)
+CUSTOM CNN,custom_cnn,29.74,0.2767,0.2708,0.3167,0.3747,20.59,184.54
+MOBILENET V2,mobilenet_v2,89.32,0.8549,0.8914,0.8534,0.8656,22.06,252.5
+EFFICIENTNET B0,efficientnet_b0,88.16,0.8361,0.8813,0.83,0.8463,25.13,305.42

@@ -1,0 +1,31 @@
+{
+    "model_name": "custom_cnn",
+    "train_loss": [
+        2.2605,
+        2.106,
+        2.0223
+    ],
+    "train_acc": [
+        0.1925,
+        0.2838,
+        0.345
+    ],
+    "val_loss": [
+        2.257,
+        2.392,
+        1.8979
+    ],
+    "val_acc": [
+        0.18,
+        0.2062,
+        0.3475
+    ],
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "total_params": 423596,
+    "trainable_params": 423596,
+    "training_time_sec": 184.54,
+    "best_val_loss": 1.8979,
+    "best_val_acc": 0.3475
+}

@@ -1,0 +1,31 @@
+{
+    "model_name": "mobilenet_v2",
+    "train_loss": [
+        1.9808,
+        1.1452,
+        1.1224
+    ],
+    "train_acc": [
+        0.5025,
+        0.7388,
+        0.7538
+    ],
+    "val_loss": [
+        0.9731,
+        0.4691,
+        0.3898
+    ],
+    "val_acc": [
+        0.835,
+        0.89,
+        0.9275
+    ],
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 0.0005,
+    "total_params": 2239244,
+    "trainable_params": 2239244,
+    "training_time_sec": 252.5,
+    "best_val_loss": 0.3898,
+    "best_val_acc": 0.9275
+}

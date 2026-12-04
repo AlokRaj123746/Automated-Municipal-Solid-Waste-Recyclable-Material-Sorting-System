@@ -1,0 +1,59 @@
+{
+    "classes": [
+        "battery",
+        "biological",
+        "brown-glass",
+        "cardboard",
+        "clothes",
+        "green-glass",
+        "metal",
+        "paper",
+        "plastic",
+        "shoes",
+        "trash",
+        "white-glass"
+    ],
+    "num_classes": 12,
+    "label_to_idx": {
+        "battery": 0,
+        "biological": 1,
+        "brown-glass": 2,
+        "cardboard": 3,
+        "clothes": 4,
+        "green-glass": 5,
+        "metal": 6,
+        "paper": 7,
+        "plastic": 8,
+        "shoes": 9,
+        "trash": 10,
+        "white-glass": 11
+    },
+    "idx_to_label": {
+        "0": "battery",
+        "1": "biological",
+        "2": "brown-glass",
+        "3": "cardboard",
+        "4": "clothes",
+        "5": "green-glass",
+        "6": "metal",
+        "7": "paper",
+        "8": "plastic",
+        "9": "shoes",
+        "10": "trash",
+        "11": "white-glass"
+    },
+    "category_descriptions": {
+        "battery": "Batteries and accumulators (hazardous/designated e-waste).",
+        "biological": "Organic and biodegradable waste (food scraps, yard trimmings).",
+        "brown-glass": "Amber/brown colored glass containers and bottles.",
+        "cardboard": "Corrugated cardboard boxes and packaging materials.",
+        "clothes": "Textiles, fabrics, and wearable garments.",
+        "green-glass": "Green colored glass containers and beverage bottles.",
+        "metal": "Ferrous and non-ferrous metal cans, tins, and foils.",
+        "paper": "Clean paper, newspapers, office sheets, and magazines.",
+        "plastic": "Rigid and flexible recyclable plastic polymers (PET, HDPE, PP).",
+        "shoes": "Footwear, leather, rubber, and fabric shoes.",
+        "trash": "Non-recyclable municipal composite residuals.",
+        "white-glass": "Clear flint glass jars and beverage containers."
+    }
+}

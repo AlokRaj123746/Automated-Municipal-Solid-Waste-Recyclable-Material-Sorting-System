@@ -1,0 +1,31 @@
+{
+    "model_name": "efficientnet_b0",
+    "train_loss": [
+        1.9692,
+        1.2612,
+        1.093
+    ],
+    "train_acc": [
+        0.4625,
+        0.7225,
+        0.7412
+    ],
+    "val_loss": [
+        0.9978,
+        0.3924,
+        0.4086
+    ],
+    "val_acc": [
+        0.8475,
+        0.9275,
+        0.9287
+    ],
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 0.0005,
+    "total_params": 4022920,
+    "trainable_params": 4022920,
+    "training_time_sec": 305.42,
+    "best_val_loss": 0.3924,
+    "best_val_acc": 0.9275
+}
