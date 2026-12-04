@@ -143,3 +143,6 @@ python Waste_Classification_Project/src/evaluate.py --model all
 - **`trashnet/`** (`2,527` images, 6 classes): Classic TrashNet benchmark dataset (`cardboard`, `glass`, `metal`, `paper`, `plastic`, `trash`).
 
 For complete experimental tables, per-class metrics, augmentation formulas, and disposal rules, see [`Waste_Classification_Project/README.md`](Waste_Classification_Project/README.md).
+LIVE DEMO
+https://alokraj123746-automated-municipal-solid-wa-streamlit-app-zoiqdv.streamlit.app/
+
